@@ -1,0 +1,14 @@
+.footer {
+  background: #0f1340;
+  padding: 2rem;
+  text-align: center;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.85rem;
+}
+
+.footer__logo {
+  color: var(--gold);
+  font-size: 1rem;
+  font-family: Georgia, serif;
+  margin-bottom: 0.4rem;
+}

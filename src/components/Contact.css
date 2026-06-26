@@ -1,0 +1,126 @@
+.contact {
+  background: var(--navy);
+  padding: 5rem 2rem;
+  color: var(--white);
+}
+
+.contact__inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.contact__title {
+  font-family: Georgia, serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.contact__desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 1.5rem;
+}
+
+.contact__email {
+  color: var(--gold);
+  font-size: 1rem;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 2px;
+  transition: opacity 0.2s;
+}
+
+.contact__email:hover {
+  opacity: 0.8;
+}
+
+.contact__phone {
+  display: block;
+  margin-top: 0.75rem;
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.contact__phone:hover {
+  color: var(--gold);
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  color: rgba(255,255,255,0.7);
+  text-transform: uppercase;
+}
+
+.form-group input,
+.form-group textarea {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 4px;
+  padding: 0.7rem 1rem;
+  color: var(--white);
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+}
+
+.contact__btn {
+  background: var(--gold);
+  color: var(--navy);
+  border: none;
+  padding: 0.85rem 2rem;
+  font-size: 1rem;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+  align-self: flex-start;
+}
+
+.contact__btn:hover {
+  background: var(--gold-light);
+}
+
+.contact__thanks {
+  color: var(--gold);
+  font-size: 1rem;
+  padding: 0.5rem 0;
+}
+
+@media (max-width: 700px) {
+  .contact__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
